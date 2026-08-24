@@ -1,0 +1,26 @@
+# Build Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Bancos H2 gerados em tempo de execucao (cada servico cria a sua pasta ./data)
+data/
+*.db
+*.mv.db
+*.trace.db
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+nbproject/
+nbactions.xml
+
+# Sistema operacional
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
